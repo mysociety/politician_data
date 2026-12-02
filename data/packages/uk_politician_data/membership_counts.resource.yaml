@@ -1,7 +1,7 @@
 title: Membership Counts
 description: Dataset of membership counts by chamber and date
 custom:
-  row_count: 8935
+  row_count: 8937
 path: membership_counts.parquet
 name: membership_counts
 profile: data-resource
@@ -42,4 +42,4 @@ schema:
       - scotland
       - wales
     example: commons
-hash: 8ced7ef3d9aceb9ca9609f6787a387e0
+hash: 16d804a644f43e51726a4c9c80005acb
